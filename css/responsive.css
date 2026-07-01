@@ -1,0 +1,631 @@
+/* ==========================================================
+   PORTFOLIO - RESPONSIVE.CSS
+   Adaptación móvil / tablet / desktop
+========================================================== */
+
+
+/* ==========================================================
+   PANTALLAS GRANDES
+========================================================== */
+
+
+@media (min-width:1400px){
+
+
+    .container{
+
+        width:1300px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:5rem;
+
+    }
+
+
+    .hero-content{
+
+        gap:100px;
+
+    }
+
+
+
+}
+
+
+
+
+/* ==========================================================
+   TABLETS
+========================================================== */
+
+
+@media (max-width:1024px){
+
+
+    /* NAV */
+
+    .navbar{
+
+        padding:18px 25px;
+
+    }
+
+
+    .nav-links{
+
+        gap:20px;
+
+    }
+
+
+
+    /* HERO */
+
+
+    .hero-content{
+
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+
+    }
+
+
+
+    .hero-left p{
+
+        margin:auto;
+
+    }
+
+
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+
+
+    .hero-right{
+
+        display:flex;
+
+        justify-content:center;
+
+    }
+
+
+
+    .profile-card{
+
+        width:350px;
+
+    }
+
+
+
+    /* PROJECTS */
+
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+}
+
+
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+
+@media (max-width:768px){
+
+
+
+    body{
+
+        overflow-x:hidden;
+
+    }
+
+
+
+
+    /* HEADER */
+
+
+    header{
+
+        top:10px;
+
+    }
+
+
+
+    .navbar{
+
+        border-radius:25px;
+
+    }
+
+
+
+
+    #menu-btn{
+
+        display:block;
+
+        color:var(--text);
+
+    }
+
+
+
+    .nav-links{
+
+
+        position:absolute;
+
+
+        top:80px;
+
+        left:0;
+
+
+        width:100%;
+
+
+        background:
+
+        rgba(252,252,253,.8);
+
+
+        backdrop-filter:blur(20px);
+
+
+        border-radius:25px;
+
+
+        padding:25px;
+
+
+        flex-direction:column;
+
+
+        align-items:center;
+
+
+        gap:25px;
+
+
+
+        transform:
+
+        translateY(-20px);
+
+
+        opacity:0;
+
+
+        pointer-events:none;
+
+
+        transition:.35s;
+
+
+
+    }
+
+
+
+    .nav-links.active{
+
+
+        transform:
+
+        translateY(0);
+
+
+        opacity:1;
+
+
+        pointer-events:auto;
+
+
+    }
+
+
+
+
+
+
+    /* HERO */
+
+
+    .hero{
+
+
+        padding-top:120px;
+
+        min-height:auto;
+
+    }
+
+
+
+    .hero h1{
+
+
+        font-size:2.7rem;
+
+
+    }
+
+
+
+    .hero h2{
+
+
+        font-size:1.3rem;
+
+
+    }
+
+
+
+    .hero p{
+
+
+        font-size:.95rem;
+
+
+    }
+
+
+
+    .hero-buttons{
+
+
+        flex-direction:column;
+
+
+        align-items:center;
+
+
+    }
+
+
+
+    .btn{
+
+
+        width:100%;
+
+
+        text-align:center;
+
+
+    }
+
+
+
+
+    .profile-card{
+
+
+        width:280px;
+
+
+    }
+
+
+
+
+
+    /* SECTIONS */
+
+
+    section{
+
+
+        padding:70px 0;
+
+
+    }
+
+
+
+
+    .section-title{
+
+
+        font-size:2rem;
+
+
+        margin-bottom:28px;
+
+
+    }
+
+
+
+
+
+
+
+    /* ABOUT */
+
+
+    .about-card{
+
+
+        padding:30px;
+
+
+        font-size:.95rem;
+
+
+    }
+
+
+
+
+
+
+
+    /* SKILLS */
+
+
+    .skills-grid{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+
+
+    .skill-card{
+
+
+        padding:30px;
+
+
+    }
+
+
+
+
+
+    /* PROJECTS */
+
+
+    .projects-grid{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+    .project-card img{
+
+
+        height:180px;
+
+
+    }
+
+
+
+
+
+    .project-buttons{
+
+
+        flex-direction:column;
+
+
+    }
+
+
+
+
+
+    /* CONTACT */
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-card {
+        padding: 25px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-card i {
+        font-size: 28px;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .social-links {
+        justify-content: center !important;
+    }
+
+    /* FOOTER */
+
+    footer .container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 25px;
+    }
+
+    footer .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    footer .footer-bottom__content {
+        align-items: center;
+    }
+
+    footer .footer-socials {
+        justify-content: center;
+    }
+
+
+
+}
+
+
+
+
+
+/* ==========================================================
+   MOBILE PEQUEÑO
+========================================================== */
+
+
+@media (max-width:420px){
+
+
+
+    .container{
+
+
+        width:94%;
+
+
+    }
+
+
+
+
+
+    .logo{
+
+
+        font-size:1.2rem;
+
+
+    }
+
+
+
+
+
+    .hero h1{
+
+
+        font-size:2.2rem;
+
+
+    }
+
+
+
+
+    .badge{
+
+
+        font-size:.8rem;
+
+
+    }
+
+
+
+
+
+    .profile-card{
+
+
+        width:240px;
+
+
+    }
+
+
+
+    .skill-card i{
+
+
+        font-size:45px;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* ==========================================================
+   LANDSCAPE MOBILE
+========================================================== */
+
+
+@media (max-height:600px) and (orientation:landscape){
+
+
+
+    .hero{
+
+
+        min-height:auto;
+
+        padding-top:120px;
+
+        padding-bottom:50px;
+
+
+    }
+
+
+
+    .hero h1{
+
+
+        font-size:2.5rem;
+
+
+    }
+
+
+
+}

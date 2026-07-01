@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional de Juan Felipe Caballero García - Desarrollador Full Stack">
+  <meta name="keywords" content="Desarrollador, Full Stack, Frontend, Backend, Web">
+  <meta name="author" content="Juan Felipe Caballero García">
+  <meta property="og:title" content="Portafolio - Juan Felipe Caballero García">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="assets/img/Image.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://portfolio-juan-felipe.netlify.app">
+  <meta name="theme-color" content="#0f172a">
+  <meta property="og:description" content="Desarrollador Full Stack Junior">
+  
+  <title>Portafolio | Juan Felipe</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Remix Icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.min.css">
+  
+  <!-- Estilos CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Background Blur -->
+  <div class="background-blur"></div>
+
+  <!-- Header -->
+  <header id="header">
+    <nav class="container navbar">
+      <a href="#home" class="logo">Juan <span>Felipe</span></a>
+      
+      <ul class="nav-links">
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+
+      <button id="menu-btn" class="menu-btn">
+        <i class="ri-menu-line"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero container" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="badge">
+          <i class="ri-code-s-slash-line"></i>
+          Bienvenido a mi portafolio
+        </div>
+        
+        <h1>Juan Felipe</h1>
+        <h2>Desarrollador Full Stack | IA | Automatización | Vibe Coding</h2>
+        
+        <p>
+          Desarrollador Full Stack Junior apasionado por crear soluciones web innovadoras. 
+          Especializado en frontend moderno y backend robusto. Siempre en busca de aprender nuevas tecnologías 
+          y mejores prácticas en desarrollo de software.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">Ver mis proyectos</a>
+          <a href="assets/cv/JuanFelipeCV.pdf" class="btn secondary" download>Descargar CV</a>
+        </div>
+      </div>
+
+      <div class="profile-card glass">
+        <img src="assets/img/Image.png" alt="Juan Felipe">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container">
+  <h2 class="section-title">Sobre mí</h2>
+  <div class="about-background"></div>
+  <div class="about-layout">
+    <div class="about-visual glass reveal">
+      <img src="assets/img/maxresdefault.jpg" alt="Imagen representativa de trabajo y creatividad">
+      <div class="about-visual-content">
+        <span class="about-badge">Disponible para proyectos</span>
+        <h3>Construyo experiencias digitales modernas con enfoque en diseño, funcionalidad y crecimiento.</h3>
+      </div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card glass">
+        <i class="ri-graduation-cap-line"></i>
+        <h3>Educación</h3>
+        <p>
+          Hoy desarrollo la mayoría de mis proyectos apoyándome en Inteligencia Artificial, aplicando metodologías de Vibe Coding para acelerar la creación de prototipos, automatizar tareas repetitivas y concentrarme en resolver problemas de negocio. Utilizo la IA como una herramienta de productividad, manteniendo siempre el control sobre la arquitectura, el código y la calidad final del producto.
+        </p>
+      </div>
+
+      <div class="about-card glass">
+        <i class="ri-code-box-line"></i>
+        <h3>Experiencia</h3>
+        <p>
+          Desarrollo aplicaciones utilizando React, Node.js e Inteligencia Artificial. Mi flujo de trabajo integra herramientas como ChatGPT, Claude, Gemini y GitHub Copilot para acelerar el desarrollo, generar prototipos rápidos y optimizar procesos sin perder el control técnico del proyecto.
+        </p>
+      </div>
+
+      <div class="about-card glass">
+        <i class="ri-lightbulb-flash-line"></i>
+        <h3>Filosofía</h3>
+        <p>
+          Creo en el código limpio, las buenas prácticas y las soluciones escalables.
+          Me motiva colaborar en equipos, aprender de otros desarrolladores y crear productos que marquen diferencia.
+          Mi objetivo es aportar valor a los usuarios y al negocio, siempre con innovación y eficiencia.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Skills Section -->
+  <section id="skills" class="container">
+    <h2 class="section-title">Habilidades técnicas</h2>
+    
+    <div class="skills-grid">
+      <div class="skill-card glass reveal">
+        <i class="ri-reactjs-line"></i>
+        <h3>Frontend</h3>
+        <p>HTML5, CSS3, JavaScript, React, Responsive Design</p>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <i class="ri-node-tree"></i>
+        <h3>Backend</h3>
+        <p>Node.js, Express, APIs REST, Bases de datos</p>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <i class="ri-database-2-line"></i>
+        <h3>Bases de Datos</h3>
+        <p>MySQL, MongoDB, SQL, Consultas optimizadas</p>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <i class="ri-git-branch-line"></i>
+        <h3>Herramientas</h3>
+        <p>Git, GitHub, VS Code, Webpack, npm</p>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <i class="ri-layout-grid-line"></i>
+        <h3>Diseño</h3>
+        <p>UI/UX, Figma, Prototipado, Mobile First</p>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <i class="ri-bug-line"></i>
+        <h3>Testing</h3>
+        <p>Jest, Testing Library, Debugging</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="container">
+    <h2 class="section-title">Proyectos destacados</h2>
+    
+    <div class="projects-grid">
+      <div class="project-card glass reveal">
+        <div class="project-image">
+          <img src="assets/img/maxresdefault.jpg" alt="Proyecto 1">
+        </div>
+        <div class="project-content">
+          <h3>Aplicación de Tareas</h3>
+          <p>Aplicación web completa para gestión de tareas con autenticación, CRUD completo y persistencia en base de datos.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/7Klinux" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="ri-github-line"></i> Código
+            </a>
+            <a href="https://github.com/7Klinux?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="ri-external-link-line"></i> Ver en vivo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal">
+        <div class="project-image">
+          <img src="assets/img/carrit.jpg" alt="Proyecto 2">
+        </div>
+        <div class="project-content">
+          <h3>Tienda en Línea</h3>
+          <p>Plataforma de e-commerce responsiva con carrito de compras, búsqueda filtrada y panel administrativo.</p>
+          <div class="project-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/7Klinux" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="ri-github-line"></i> Código
+            </a>
+            <a href="https://github.com/7Klinux?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="ri-external-link-line"></i> Ver en vivo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal">
+        <div class="project-image">
+          <img src="assets/img/redes.jpg" alt="Proyecto 3">
+        </div>
+        <div class="project-content">
+          <h3>Red Social</h3>
+          <p>Red social con sistema de publicaciones, comentarios, likes y notificaciones en tiempo real.</p>
+          <div class="project-tags">
+            <span class="tag">Full Stack</span>
+            <span class="tag">WebSockets</span>
+            <span class="tag">SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/7Klinux" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="ri-github-line"></i> Código
+            </a>
+            <a href="https://github.com/7Klinux?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="ri-external-link-line"></i> Ver en vivo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container">
+    <h2 class="section-title">Ponte en contacto</h2>
+    
+    <div class="contact-content">
+      <div class="contact-info">
+        <div class="contact-card glass reveal">
+          <div>
+            <i class="ri-mail-line"></i>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:7klinux@gmail.com">7klinux@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-card glass reveal">
+          <div>
+            <i class="ri-phone-line"></i>
+          </div>
+          <div>
+            <h3>Teléfono</h3>
+            <a href="tel:+573184707325">+57 (318) 470-7325</a>
+          </div>
+        </div>
+
+        <div class="contact-card glass reveal">
+          <div>
+            <i class="ri-map-pin-line"></i>
+          </div>
+          <div>
+            <h3>Ubicación</h3>
+            <p>Colombia - Antioquia - Rionegro</p>
+          </div>
+        </div>
+
+        <div class="contact-card glass reveal">
+          <div>
+            <i class="ri-time-line"></i>
+          </div>
+          <div>
+            <h3>Disponibilidad</h3>
+            <p>Lun - Vie, 10AM - 5PM</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form glass reveal" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact">
+        <h3 style="color: var(--text); margin-bottom: 25px; font-size: 1.3rem;">Envíame un mensaje</h3>
+        
+        <div class="form-group">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Asunto</label>
+          <input type="text" id="subject" name="subject" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn primary">Enviar mensaje</button>
+      </form>
+    </div>
+
+    <div class="social-links" style="justify-content: center; margin-top: 50px;">
+      <a href="https://github.com/7Klinux" class="social-btn" title="GitHub" target="_blank" rel="noopener noreferrer">
+        <i class="ri-github-line"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/kalincode-now-abb66a321/" class="social-btn" title="LinkedIn">
+        <i class="ri-linkedin-box-line"></i>
+      </a>
+      <a href="https://twitter.com/kalincodenow" class="social-btn" title="Twitter">
+        <i class="ri-twitter-line"></i>
+      </a>
+      <a href="https://www.instagram.com/kalincodenow/" class="social-btn" title="Instagram">
+        <i class="ri-instagram-line"></i>
+      </a>
+      <a href="https://www.tiktok.com/@kalinux7" class="social-btn"  title="TikTok" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <i class="ri-tiktok-line"></i>
+        </a>
+      <a href="https://wa.me/573184707325?text=Hola%20quiero%20más%20información" class="social-btn" title="Whatsapp" target="_blank" rel="noopener noreferrer">
+  <i class="ri-whatsapp-line"></i>
+</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-section">
+        <h3>
+          <i class="ri-code-s-slash-line"></i> Juan Felipe
+        </h3>
+        <p>
+          Transformo ideas en aplicaciones reales usando IA, automatización y Vibe Coding. Mi enfoque combina creatividad, ingeniería de software y herramientas de inteligencia artificial para desarrollar soluciones modernas, rápidas y escalables.
+        </p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Enlaces rápidos</h3>
+        <ul>
+          <li><a href="#home"><i class="ri-arrow-right-s-line"></i>Inicio</a></li>
+          <li><a href="#about"><i class="ri-arrow-right-s-line"></i>Sobre mí</a></li>
+          <li><a href="#skills"><i class="ri-arrow-right-s-line"></i>Habilidades</a></li>
+          <li><a href="#projects"><i class="ri-arrow-right-s-line"></i>Proyectos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Derechos de Autor</h3>
+        <ul>
+          <li><i class="ri-copyright-line"></i> © 2026 Todos los derechos reservados</li>
+          <li><i class="ri-shield-check-line"></i> Licencia MIT</li>
+          <li><i class="ri-book-line"></i> Documentación</li>
+          <li><i class="ri-file-shield-line"></i> Políticas de privacidad</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom__content">
+        <p>© 2026 Juan Felipe. Todos los derechos reservados.</p>
+        <p>Desarrollado con <i class="ri-heart-fill"></i> usando HTML, CSS y JavaScript</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/typing.js"></script>
+  <script src="js/scroll.js"></script>
+</body>
+</html>

@@ -1,0 +1,744 @@
+/* ==========================================================
+   PORTFOLIO - ANIMATIONS.CSS
+   Animaciones y efectos premium
+========================================================== */
+
+
+/* ==========================
+   FADE IN GENERAL
+========================== */
+
+.fade-in{
+    opacity:0;
+    animation:fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+
+/* ==========================
+   HERO ANIMATIONS
+========================== */
+
+
+.hero-left{
+
+    animation:
+
+    slideLeft 1s ease forwards;
+
+}
+
+
+.hero-right{
+
+    animation:
+
+    slideRight 1s ease forwards;
+
+}
+
+
+@keyframes slideLeft{
+
+
+from{
+
+opacity:0;
+
+transform:translateX(-80px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+
+}
+
+
+
+@keyframes slideRight{
+
+
+from{
+
+opacity:0;
+
+transform:translateX(80px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+
+}
+
+
+
+/* ==========================
+   PROFILE FLOAT
+========================== */
+
+
+.profile-card{
+
+    animation:
+
+    floating 5s ease-in-out infinite;
+
+}
+
+
+
+@keyframes floating{
+
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+
+}
+
+
+
+/* ==========================
+   GLASS SHINE EFFECT
+========================== */
+
+
+.glass{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+
+.glass::before{
+
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:70%;
+
+height:100%;
+
+
+background:
+
+linear-gradient(
+
+120deg,
+
+transparent,
+
+rgba(255,255,255,.5),
+
+transparent
+
+);
+
+
+transition:.8s;
+
+
+}
+
+
+
+.glass:hover::before{
+
+
+left:130%;
+
+
+}
+
+
+
+/* ==========================
+   CARD HOVER
+========================== */
+
+
+.skill-card,
+.project-card,
+.about-card{
+
+
+animation:
+
+cardAppear .8s ease both;
+
+
+}
+
+
+
+@keyframes cardAppear{
+
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(40px)
+scale(.96);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0)
+scale(1);
+
+}
+
+
+}
+
+
+
+
+/* ==========================
+   BUTTON EFFECT
+========================== */
+
+
+.btn{
+
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+
+.btn::before{
+
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+
+width:100%;
+
+height:100%;
+
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.35),
+
+transparent
+
+);
+
+
+transition:.5s;
+
+
+}
+
+
+
+.btn:hover::before{
+
+
+left:100%;
+
+
+}
+
+
+
+
+
+/* ==========================
+   BADGE PULSE
+========================== */
+
+
+.badge{
+
+
+animation:
+
+pulse 2.5s infinite;
+
+
+}
+
+
+@keyframes pulse{
+
+
+0%{
+
+box-shadow:
+
+0 0 0 0 rgba(34,197,94,.4);
+
+}
+
+
+
+70%{
+
+box-shadow:
+
+0 0 0 18px transparent;
+
+}
+
+
+
+100%{
+
+box-shadow:
+
+0 0 0 0 transparent;
+
+}
+
+
+
+}
+
+
+
+
+
+/* ==========================
+   SECTION TITLE
+========================== */
+
+
+.section-title{
+
+
+animation:
+
+titleMove 1s ease;
+
+
+}
+
+
+
+@keyframes titleMove{
+
+
+from{
+
+opacity:0;
+
+letter-spacing:15px;
+
+}
+
+
+to{
+
+opacity:1;
+
+letter-spacing:normal;
+
+}
+
+
+
+}
+
+
+
+
+/* ==========================
+   ICONS
+========================== */
+
+
+.skill-card i{
+
+
+transition:.4s;
+
+
+}
+
+
+
+.skill-card:hover i{
+
+
+transform:
+
+rotateY(360deg)
+scale(1.2);
+
+
+}
+
+
+
+
+
+/* ==========================
+   PROJECT IMAGE
+========================== */
+
+
+.project-card img{
+
+
+transition:
+
+transform .5s ease;
+
+
+}
+
+
+
+.project-card:hover img{
+
+
+transform:
+
+scale(1.08);
+
+
+}
+
+
+
+
+
+/* ==========================
+   BACKGROUND ORBS
+========================== */
+
+
+.background-blur::before{
+
+
+content:"";
+
+position:absolute;
+
+
+width:300px;
+
+height:300px;
+
+
+background:
+
+radial-gradient(
+
+circle,
+
+rgba(34,197,94,0.34),
+
+transparent
+
+);
+
+
+top:15%;
+
+left:10%;
+
+
+border-radius:50%;
+
+
+animation:
+
+orbMove 12s infinite alternate;
+
+
+}
+
+
+
+.background-blur::after{
+
+
+content:"";
+
+position:absolute;
+
+
+width:350px;
+
+height:350px;
+
+
+background:
+
+radial-gradient(
+
+circle,
+
+rgba(21,128,61,0.27),
+
+transparent
+
+);
+
+
+bottom:10%;
+
+right:10%;
+
+
+border-radius:50%;
+
+
+animation:
+
+orbMove2 15s infinite alternate;
+
+
+}
+
+
+
+@keyframes orbMove{
+
+
+from{
+
+transform:
+
+translate(0,0);
+
+}
+
+
+to{
+
+transform:
+
+translate(80px,40px);
+
+}
+
+
+}
+
+
+
+@keyframes orbMove2{
+
+
+from{
+
+transform:
+
+translate(0,0);
+
+}
+
+
+to{
+
+transform:
+
+translate(-80px,-50px);
+
+}
+
+
+}
+
+
+
+
+
+/* ==========================
+   SCROLL REVEAL STATES
+========================== */
+
+
+.reveal{
+
+
+opacity:0;
+
+transform:
+
+translateY(60px);
+
+
+transition:
+
+all .8s ease;
+
+
+}
+
+
+.reveal.active{
+
+
+opacity:1;
+
+
+transform:
+
+translateY(0);
+
+
+}
+
+
+
+
+/* ==========================
+   CURSOR GLOW
+========================== */
+
+
+body::after{
+
+
+content:"";
+
+position:fixed;
+
+width:200px;
+
+height:200px;
+
+
+background:
+
+radial-gradient(
+
+circle,
+
+rgba(34,197,94,0.12),
+
+transparent 70%
+
+);
+
+
+pointer-events:none;
+
+
+top:var(--y);
+
+left:var(--x);
+
+
+z-index:-1;
+
+
+}
+
+
+
+
+
+
+/* ==========================
+   REDUCED MOTION
+========================== */
+
+
+@media(prefers-reduced-motion:reduce){
+
+
+*{
+
+animation:none!important;
+
+transition:none!important;
+
+}
+
+
+}
